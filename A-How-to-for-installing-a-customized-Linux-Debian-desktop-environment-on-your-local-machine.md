@@ -43,4 +43,6 @@ The theme contains the settings for a 3D desktop-cube, which could be rotated 36
 
 Install Compiz (with the needed repository within your sources.list-files). It controls the mainframe(s) and GPU-tasks:  
 > sudo apt-get install -f -y compiz emerald fusion-icon  
+
+Follow instructions on their website. After that, you can open a panel with advanced settings for the desktop, realized by different small script-packages to extend the possibilities of GPU-tasks.
   
