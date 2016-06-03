@@ -25,11 +25,14 @@ Fetch GPG key for dotdeb.org repos:
 Make an update with APT !!!:  
 > sudo apt-get update  
 
+Ensure you have the standard CLI utilities installed:
+> sudo apt-get install --reinstall -f -y sudo nano wget curl htop git-core aptitude
+
 Check your operation-system to be ready for compile some files when needed:  
-> sudo apt-get install -f -y build-essentials  
+> sudo apt-get install -f -y linux-image-$(uname -r) linux-header-$(uname -r) build-essentials
   
 Install following packages to get the desktop controller files for the basic setup:  
-> sudo apt-get install -f -y gnome-core gnome-shell lightdm xorg x11-common lightdm-gtk-greeter   
+> sudo apt-get install -f -y gnome-core gnome-shell lightdm xorg x11-common lightdm-gtk-greeter  
   
 Install the Gnome ColorChooser configuration tool. You'll need that for setup the theme-colors by entering RGBA values:  
 > sudo apt-get install -f -y gnome-color-chooser  
@@ -49,3 +52,6 @@ http://compiz-debian.tuxfamily.org/
 
 Please follow the instructions on their website. After that, you can open a panel with advanced settings for the desktop, realized by different small script-packages to extend the possibilities of GPU-tasks.  
   
+  
+--
+#linux #debian #desktop #environment #custom #settings #configuration #prepared #file
