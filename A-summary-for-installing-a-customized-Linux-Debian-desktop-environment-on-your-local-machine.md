@@ -54,4 +54,4 @@ Please follow the instructions on their website. After that, you can open a pane
   
   
 --
-#linux #debian #desktop #environment #custom #settings #configuration #prepared #file
+\#linux \#debian \#desktop \#environment \#custom \#settings \#configuration \#prepared \#file
