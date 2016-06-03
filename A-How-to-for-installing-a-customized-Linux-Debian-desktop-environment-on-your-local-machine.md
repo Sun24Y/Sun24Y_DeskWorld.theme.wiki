@@ -6,7 +6,7 @@ A summary for how-to install a customized desktop environment.
 Check your Sources.List file for the correct repositories.  
 In my configuration, I'm using these lines:  
   
-[bof]  
+[code]  
 deb-src http://ftp.de.debian.org/debian/ jessie main contrib non-free 
 deb http://security.debian.org/ jessie/updates main contrib non-free 
 deb-src http://security.debian.org/ jessie/updates main contrib non-free 
@@ -14,15 +14,15 @@ deb http://ftp.de.debian.org/debian/ jessie-backports main contrib non-free
 deb-src http://ftp.de.debian.org/debian/ jessie-backports main contrib non-free 
 deb http://ftp.de.debian.org/debian/ sid main contrib non-free 
 deb-src http://ftp.de.debian.org/debian/ sid main contrib non-free 
+deb http://packages.dotdeb.org jessie all  
+deb-src http://packages.dotdeb.org jessie all  
+[/code]  
   
 Fetch GPG key:  
 > wget https://www.dotdeb.org/dotdeb.gpg  
 > sudo apt-key add dotdeb.gpg  
   
 ...add these lines to the /etc/apt/sources.list file:  
-deb http://packages.dotdeb.org jessie all  
-deb-src http://packages.dotdeb.org jessie all  
-[eof]  
   
 Make an update with APT:  
 > sudo apt-get update  
@@ -35,7 +35,14 @@ Install following packages to get the desktop controller files for the basic set
   
 Install the Gnome ColorChooser configuration tool. You'll need that for setup the theme-colors by entering RGBA values:  
 > sudo apt-get install -f -y gnome-color-chooser  
+  
+Now you can load the GTK-theme-colors.file by starting the gnome-tool:  
+> gksudo gnome-color-chooser  
+  
+Change the settings conform your desired appearance of the theme-colors and export it with another filename to your new file destination.  
+  
+The theme contains the settings for a 3D desktop-cube, which could be rotated 360°degrees around the viewport with enhanced light-effects in different colors and a wide range of rich contrasts and color settings. This was a dedicated task to prevent a boring "theme-color-feeling" over the time with these fresh and deep-minded RGBA-gradients.  
 
-Now you can load the GTK-theme-colors.file by starting the gnome-tool:
-> gksudo gnome-color-chooser
-
+Install Compiz (with the needed repository within your sources.list-files). It controls the mainframe(s) and GPU-tasks:  
+> sudo apt-get install -f -y compiz emerald fusion-icon  
+  
