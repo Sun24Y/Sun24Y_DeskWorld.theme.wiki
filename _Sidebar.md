@@ -1,0 +1,1 @@
+[**Read a summary for installing a customized Linux Debian desktop environment on your local machine**](https://github.com/Sun24Y/Desktop/wiki/A-summary-for-installing-a-customized-Linux-Debian-desktop-environment-on-your-local-machine)
