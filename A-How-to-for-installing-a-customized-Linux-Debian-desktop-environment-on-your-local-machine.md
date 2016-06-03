@@ -17,12 +17,11 @@ deb-src http://ftp.de.debian.org/debian/ sid main contrib non-free
 deb http://packages.dotdeb.org jessie all  
 deb-src http://packages.dotdeb.org jessie all  
 [/code]  
+...add these lines to the /etc/apt/sources.list file:  
   
-Fetch GPG key:  
+Fetch GPG key for dotdeb.org repos:  
 > wget https://www.dotdeb.org/dotdeb.gpg  
 > sudo apt-key add dotdeb.gpg  
-  
-...add these lines to the /etc/apt/sources.list file:  
   
 Make an update with APT:  
 > sudo apt-get update  
@@ -31,7 +30,7 @@ Check your operation-system to be ready for compile some files when needed:
 > sudo apt-get install -f -y build-essentials  
   
 Install following packages to get the desktop controller files for the basic setup:  
-> sudo apt-get install -f -y gnome-core gnome-shell lightdm xorg x11-common lightdm-gtk-greeter  
+> sudo apt-get install -f -y gnome-core gnome-shell lightdm xorg x11-common lightdm-gtk-greeter   
   
 Install the Gnome ColorChooser configuration tool. You'll need that for setup the theme-colors by entering RGBA values:  
 > sudo apt-get install -f -y gnome-color-chooser  
