@@ -16,7 +16,7 @@ In my configuration, I'm using these lines:
 `deb http://packages.dotdeb.org jessie all  `  
 `deb-src http://packages.dotdeb.org jessie all`    
   
-...add these lines to the /etc/apt/sources.list file, then you can update with an advanced repository-range to get more software for installation:  
+...add these lines to the /etc/apt/sources.list file, then you can update with an advanced repository-range to get more software for installations:  
   
 Fetch GPG key for dotdeb.org repos:  
 > wget https://www.dotdeb.org/dotdeb.gpg  
