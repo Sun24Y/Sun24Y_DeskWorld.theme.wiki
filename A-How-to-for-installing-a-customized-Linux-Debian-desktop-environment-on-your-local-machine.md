@@ -6,7 +6,6 @@ A summary for how-to install a customized desktop environment.
 Check your Sources.List file for the correct repositories.  
 In my configuration, I'm using these lines:  
   
-[code]  
 `deb-src http://ftp.de.debian.org/debian/ jessie main contrib non-free `
 `deb http://security.debian.org/ jessie/updates main contrib non-free `
 `deb-src http://security.debian.org/ jessie/updates main contrib non-free `
@@ -16,7 +15,7 @@ In my configuration, I'm using these lines:
 `deb-src http://ftp.de.debian.org/debian/ sid main contrib non-free `
 `deb http://packages.dotdeb.org jessie all  `
 `deb-src http://packages.dotdeb.org jessie all`  
-[/code]  
+  
 ...add these lines to the /etc/apt/sources.list file:  
   
 Fetch GPG key for dotdeb.org repos:  
