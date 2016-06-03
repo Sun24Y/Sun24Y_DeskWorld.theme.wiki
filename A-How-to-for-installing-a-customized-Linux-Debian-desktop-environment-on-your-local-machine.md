@@ -7,15 +7,15 @@ Check your Sources.List file for the correct repositories.
 In my configuration, I'm using these lines:  
   
 [code]  
-deb-src http://ftp.de.debian.org/debian/ jessie main contrib non-free 
-deb http://security.debian.org/ jessie/updates main contrib non-free 
-deb-src http://security.debian.org/ jessie/updates main contrib non-free 
-deb http://ftp.de.debian.org/debian/ jessie-backports main contrib non-free 
-deb-src http://ftp.de.debian.org/debian/ jessie-backports main contrib non-free 
-deb http://ftp.de.debian.org/debian/ sid main contrib non-free 
-deb-src http://ftp.de.debian.org/debian/ sid main contrib non-free 
-deb http://packages.dotdeb.org jessie all  
-deb-src http://packages.dotdeb.org jessie all  
+`deb-src http://ftp.de.debian.org/debian/ jessie main contrib non-free `
+`deb http://security.debian.org/ jessie/updates main contrib non-free `
+`deb-src http://security.debian.org/ jessie/updates main contrib non-free `
+`deb http://ftp.de.debian.org/debian/ jessie-backports main contrib non-free `
+`deb-src http://ftp.de.debian.org/debian/ jessie-backports main contrib non-free `
+`deb http://ftp.de.debian.org/debian/ sid main contrib non-free `
+`deb-src http://ftp.de.debian.org/debian/ sid main contrib non-free `
+`deb http://packages.dotdeb.org jessie all  `
+`deb-src http://packages.dotdeb.org jessie all`  
 [/code]  
 ...add these lines to the /etc/apt/sources.list file:  
   
@@ -23,7 +23,7 @@ Fetch GPG key for dotdeb.org repos:
 > wget https://www.dotdeb.org/dotdeb.gpg  
 > sudo apt-key add dotdeb.gpg  
   
-Make an update with APT:  
+Make an update with APT !!!:  
 > sudo apt-get update  
 
 Check your operation-system to be ready for compile some files when needed:  
