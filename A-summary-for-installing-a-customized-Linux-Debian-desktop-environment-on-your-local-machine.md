@@ -29,7 +29,7 @@
 > sudo apt-get install --reinstall -f -y sudo nano wget curl htop git-core aptitude
 
 **Check your operation-system to be ready for compile some files when needed:**  
-> sudo apt-get install -f -y linux-image-$(uname -r) linux-header-$(uname -r) build-essentials
+> sudo apt-get install -f -y linux-image-$(uname -r) linux-header-$(uname -r) build-essentials php5-dev  
   
 **Install following packages to get the desktop controller files for the basic setup:**  
 > sudo apt-get install -f -y gnome-core gnome-shell lightdm xorg x11-common lightdm-gtk-greeter  
