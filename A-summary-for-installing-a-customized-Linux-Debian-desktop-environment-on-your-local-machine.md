@@ -1,6 +1,8 @@
 # "Sun24Y" DeskWorld  
 ![](https://docs.google.com/uc?export=download&id=0B5YtQ2Ka-H8XYmNncnpvZGFwSHc)  
   
+<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FLoopshape%2Fposts%2F908304355963919&width=500" width="500" height="784" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
+  
 **A summary for how-to install a customized desktop environment.**  
 **Check your Sources.List file for the correct repositories.**  
 **In my configuration, I'm using these lines:**  
