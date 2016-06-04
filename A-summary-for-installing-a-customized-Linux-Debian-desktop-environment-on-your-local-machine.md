@@ -82,7 +82,7 @@ http://compiz-debian.tuxfamily.org/
 #  
 ------------------------------------------------------------------------------------------------   
 #  
-**After a successful installation of all components, you're now proud owner of a running Compiz+Emerald instance for more fun while working with the desktop.**  
+**After a successful installation of all components, you're now a proud owner of a running Compiz+Emerald instance for more fun while working with the desktop as usual.**  
 #  
 ------------------------------------------------------------------------------------------------   
 #  
